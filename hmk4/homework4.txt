@@ -1,4 +1,24 @@
 Homework 4 Answers
+
+STEP A QUESTION ANSWER:
+credential.helper=osxkeychain
+init.defaultbranch=main
+user.name=Mustafa Baturalp Soylu
+user.email=mustafabaturalpsoylu@gmail.com
+core.editor=nano
+
+STEP B QUESTION ANSWER:
+total 24
+drwxr-xr-x   9 baturalpsoylu  staff  288 Jan  1 16:55 .
+drwxr-xr-x@  3 baturalpsoylu  staff   96 Jan  1 16:55 ..
+-rw-r--r--   1 baturalpsoylu  staff   21 Jan  1 16:55 HEAD
+-rw-r--r--   1 baturalpsoylu  staff  317 Jan  1 16:55 config
+-rw-r--r--   1 baturalpsoylu  staff   73 Jan  1 16:55 description
+drwxr-xr-x  15 baturalpsoylu  staff  480 Jan  1 16:55 hooks
+drwxr-xr-x   3 baturalpsoylu  staff   96 Jan  1 16:55 info
+drwxr-xr-x   4 baturalpsoylu  staff  128 Jan  1 16:55 objects
+drwxr-xr-x   4 baturalpsoylu  staff  128 Jan  1 16:55 refs
+
 STEP C QUESTION ANSWER:
 [Isik University Software Engineering](https://www.isikun.edu.tr/akademik/muhendislik-fakultesi/bolumler-ve-programlar/bilgisayar-muhendisligi/programlar/lisans-programi/yazilim-muhendisligi)
 STEP D ANSWER:
