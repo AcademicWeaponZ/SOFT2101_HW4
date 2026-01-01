@@ -1,0 +1,75 @@
+Homework 4 Answers
+STEP C QUESTION ANSWER:
+[Isik University Software Engineering](https://www.isikun.edu.tr/akademik/muhendislik-fakultesi/bolumler-ve-programlar/bilgisayar-muhendisligi/programlar/lisans-programi/yazilim-muhendisligi)
+STEP D ANSWER:
+*.class
+*.log
+.DS_Store
+STEP F ANSWER:
+Commits on feature-1:
+2745a83 satisfying requirement one
+81133a3 setting up gitignore
+244a2e8 Updated README with project description and team members
+Files in hmk1:
+RangePrinter.class
+RangePrinter.java
+STEP J ANSWER:
+e081f2e satisfying requirement change two
+2745a83 satisfying requirement one
+81133a3 setting up gitignore
+244a2e8 Updated README with project description and team members
+STEP K ANSWER:
+3a64233 satisfying requirement change three
+2745a83 satisfying requirement one
+81133a3 setting up gitignore
+244a2e8 Updated README with project description and team members
+STEP L ANSWER:
+Merge Conflict Message:
+On branch main
+Your branch is based on 'origin/main', but the upstream is gone.
+  (use "git branch --unset-upstream" to fixup)
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   RangePrinter.java
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	../hmk4/
+
+no changes added to commit (use "git add" and/or "git commit -a")
+STEP M ANSWER:
+import java.util.Scanner;
+
+public class RangePrinter {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter first number:");
+        int num1 = scanner.nextInt();
+        System.out.println("Enter second number:");
+        int num2 = scanner.nextInt();
+
+        int start = Math.min(num1, num2);
+        int end = Math.max(num1, num2);
+
+        System.out.println("Odd numbers between " + start + " and " + end + ":");
+        for (int i = start + 1; i < end; i++) {
+            if (i % 2 != 0) {
+                 System.out.print(i + " ");
+            }
+        }
+        System.out.println();
+
+        System.out.println("Even numbers between " + start + " and " + end + ":");
+        for (int i = start + 1; i < end; i++) {
+            if (i % 2 == 0) {
+                 System.out.print(i + " ");
+            }
+        }
+        System.out.println();
+    }
+}
